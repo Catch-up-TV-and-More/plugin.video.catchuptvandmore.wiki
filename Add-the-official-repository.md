@@ -11,7 +11,7 @@ I will continue to submit the addon on the official Kodi repository.
 
 ## Which versions are on the repository
 
-* Leila - Test DRM (To test DRM, it's the GitHub master branch for https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmoretestdrmkodi18)
+* Leia - Test DRM (To test DRM, it's the GitHub master branch for https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmoretestdrmkodi18)
 * Krypton - Release (last stable version available, it's the GitHub master branch)
 * Krypton - Bêta (last beta version available, it's the GitHub dev branch)
 * Jarvis - Release (idem as Krypton Release but for Kodi 16)
