@@ -5,3 +5,4 @@
     * [Kodi Live TV](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/How-to-bind-Catch-Up-TV-&-More-Live-TV-channels-to-Kodi-Live-TV-feature)
 * [Contribution](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/Contribution)
     * [Release workflow](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/Release-workflow)
+* [Issues](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/Issues)
