@@ -1,5 +1,5 @@
 * [Home](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki)
-* [Installation]()
+* [Installation](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/Installation)
     * [Add the official repository](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/Add-the-official-repository)
     * [Configuration DRM with Inputstream Helper](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/Configuration-DRM-with-Inputstream-Helper)
     * [Bind Catch Up TV & More Live TV channels to Kodi Live TV](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore/wiki/How-to-bind-Catch-Up-TV-&-More-Live-TV-channels-to-Kodi-Live-TV-feature)
