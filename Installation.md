@@ -1,0 +1,1 @@
+To install Catch-up TV & More, you can follow the step-by-step guide on our website: https://catch-up-tv-and-more.github.io/installation/
