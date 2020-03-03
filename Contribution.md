@@ -42,7 +42,9 @@ Each menu of each level of the add-on is given by the `menu` dictionary in the p
 
 _e.g. The root menu in given by `root.py` and the French catch-up tv menu is given by `fr_replay.py`_.
 
-# How to disable a menu
+# How to contribute
+
+## How to disable a menu
 
 Sometimes we need to disable a menu (maybe temporarily) because the content is no longer available (_e.g. a live TV channel_).
 
@@ -54,6 +56,15 @@ The procedure below describes how to disable the `TF1` channel of the `French li
 
 **Caution:** In order not to "break" the menu arrangement chosen by the user, you should never delete a menu present in a skeleton, even if the latter may never be activated again. It is only necessary to pass `enabled` to `False` as indicated above.
 
-# How to contribute
+## How to add a new menu
 
-TODO
+This section explains how to add a new menu like a new country, a new channel or a new website...
+
+The procedure below describes how to add the `Foo` channel in the `French live TV` menu:
+
+1. Open the parent menu skeleton python file of the menu to add (_here `fr_live.py`_)
+2. Add a new dictionary with the `foo` id
+3. Fill in the `callback`, `thumb`, `module`, ... fields
+4. Set `enabled` to `True`
+5. **Concerning the `order` field, you need to choose a value that does not exists yet in this `menu` dictionary**
+6. Preferably, place the new dictionary "in the right place" in the skeleton file (so that the order of the `order` fields is increasingly respected in the file)
