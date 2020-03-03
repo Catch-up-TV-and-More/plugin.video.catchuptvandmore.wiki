@@ -42,6 +42,18 @@ Each menu of each level of the add-on is given by the `menu` dictionary in the p
 
 _e.g. The root menu in given by `root.py` and the French catch-up tv menu is given by `fr_replay.py`_.
 
+# How to disable a menu
+
+Sometimes we need to disable a menu (maybe temporarily) because the content is no longer available (_e.g. a live TV channel_).
+
+The procedure below describes how to disable the `TF1` channel of the `French live TV` menu:
+
+1. Open the parent menu skeleton python file of the menu to disable (_here `fr_live.py`_)
+2. Find in the `menu` dictionary the menu id to disable (_here `tf1`_)
+3. Set the `enabled` field to `False`
+
+**Caution:** In order not to "break" the menu arrangement chosen by the user, you should never delete a menu present in a skeleton, even if the latter may never be activated again. It is only necessary to pass `enabled` to `False` as indicated above.
+
 # How to contribute
 
 TODO
