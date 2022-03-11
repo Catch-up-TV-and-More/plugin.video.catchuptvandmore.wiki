@@ -19,7 +19,7 @@ I will continue to submit the addon on the official Kodi repository.
 ## How to add the repository on my Kodi
 
 1. "Settings" --> "File manager" --> "Add source"
-2. Fill in the repository URL: *https://repo.cecchettosylvain.fr/zip*
+2. Fill in the repository URL: *https://catch-up-tv-and-more.github.io/repo/*
 3. Fill in the source name: *Catch-up Tv & More source*
 4. Click "OK"
 5. Go back to the settings root menu --> "System settings" --> Tab "Add-ons"
