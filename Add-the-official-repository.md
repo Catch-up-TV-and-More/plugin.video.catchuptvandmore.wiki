@@ -11,10 +11,7 @@ I will continue to submit the addon on the official Kodi repository.
 
 ## Which versions are on the repository
 
-* Krypton - Release (last stable version available, it's the GitHub master branch)
-* Krypton - Bêta (last beta version available, it's the GitHub dev branch)
-* Jarvis - Release (idem as Krypton Release but for Kodi 16)
-* Jarvis - Bêta (idem as Krypton Beta but for Kodi 16)
+* The stable channel corresponds to the master branch of the GitHub repository while the beta channel corresponds to the dev branch.
 
 ## How to add the repository on my Kodi
 
@@ -23,11 +20,11 @@ I will continue to submit the addon on the official Kodi repository.
 3. Fill in the source name: *Catch-up Tv & More source*
 4. Click "OK"
 5. Go back to the settings root menu --> "System settings" --> Tab "Add-ons"
-6. Enable "Unknown sources" and click "Yes" during the warnind bialog box
+6. Enable "Unknown sources" and click "Yes" during the warning dialog box
 7. Go back to the Kodi home menu --> Enter in tab "Add-ons"
-8. Enter in the "Package Installer" icon at the top left corner
+8. Enter the "Package Installer" icon in the top left corner
 9. "Install from zip file" --> "Catch-up Tv & More source"
-10. Choose the desired version (for example catchuptvandmore.kodi.kryton.beta.zip)
-11. "Install from repository" --> "Catch-up TV & More Krypton beta repository" --> "Videos Add-ons" --> Catch-up TV & More"
+10. Choose the desired version (for example Beta_channel/repository.catchuptvandmore.beta-0.0.6.zip)
+11. "Install from repository" --> "Catch-up TV & More Krypton beta repository" --> "Videos Add-ons" --> "Catch-up TV & More"
 12. "Install" --> "Choose the version"
 13. Enjoy !
