@@ -19,7 +19,7 @@
 13. Choose "Remote Path" in "Location"
 14. Copy `https://github.com/Catch-up-TV-and-More/xmltv/blob/master/tv_guide_fr.xml?raw=true` in "XMLTV URL"
 15. Enable "Cache XMLTV at local storage"
-12. Finally choose "Ok" in order to save the settings
+12. Finally, choose "Ok" in order to save the settings
 13. Restart Kodi
 14. Normally you can now found Live TV channels in the "TV" tabs of Kodi  
 
@@ -31,12 +31,12 @@
 6. Choose "IPTV Recorder"
 7. Choose "Configure"
 8. Go in "Jobs and Rules" tab
-9. Choose "ffmeg exe" and put the path of the ffmpeg binary (depends of each OS) / Maybe need to be install if not present
+9. Choose "ffmeg exe" and put the path of the ffmpeg binary (depends on each OS) / Maybe need to be installed if not present
 10. Restart Kodi
 11. Open the add-on "IPTV Recorder"
 12. Go to "Channel Groups"
 13. Select the channel
-14. Select the programm
+14. Select the program
 15. Select the record mode
 
 ## Hide channels or country
